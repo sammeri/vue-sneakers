@@ -6,8 +6,6 @@ import CartItemList from './CartItemList.vue'
 import DrawerHead from './DrawerHead.vue'
 import InfoBlock from '../InfoBlock.vue'
 
-// const emit = defineEmits(['createOrder'])
-
 const props = defineProps({
   totalPrice: Number,
   vatPrice: Number,
@@ -52,18 +50,17 @@ const buttonDisabled = computed(() => isCreating.value || cartIsEmpty.value)
         v-if="orderId"
         title="Заказ оформлен!"
         :description="`Ваш заказ #${orderId} скоро будет передан курьерской доставке`"
-        imageUrl="/order-success-icon.png"
+        imageUrl="/vue-sneakers/order-success-icon.png"
       />
 
       <InfoBlock
         v-if="!totalPrice && !orderId"
         title="Корзина пустая"
         description="Добавьте хотя бы одну пару кроссовок, чтобы сделать заказ"
-        imageUrl="/package-icon.png"
+        imageUrl="/vue-sneakers/package-icon.png"
       />
     </div>
 
-    <!-- <div v-if="!totalPrice" class="flex h-full items-center"></div> -->
     <div v-else>
       <CartItemList />
 

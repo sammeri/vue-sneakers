@@ -11,7 +11,7 @@ const emit = defineEmits(['onClickRemove'])
 
 <template>
   <div class="flex items-center border border-slate-200 p-4 rounded-xl gap-4">
-    <img class="w-16 h-16" :src="imageUrl" alt="Card Image" />
+    <img class="w-16 h-16" :src="'/vue-sneakers' + imageUrl" alt="Card Image" />
     <div class="flex flex-col justify-between w-full">
       <div class="flex justify-between gap-2">
         <p class="flex items-center text-sm/4">{{ title }}</p>

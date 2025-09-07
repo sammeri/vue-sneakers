@@ -18,7 +18,7 @@ defineProps({
     <img
       v-if="onClickFavorite"
       @click="onClickFavorite"
-      :src="!isFavorite ? '/like-1.svg' : '/like-2.svg'"
+      :src="!isFavorite ? '/vue-sneakers/like-1.svg' : '/vue-sneakers/like-2.svg'"
       alt="Like"
     />
     <img :src="imageUrl" alt="Card Image" />
@@ -32,7 +32,7 @@ defineProps({
       <img
         v-if="onClickAdd"
         @click="onClickAdd"
-        :src="!isAdded ? '/plus.svg' : '/checked.svg'"
+        :src="!isAdded ? '/vue-sneakers/plus.svg' : '/vue-sneakers/checked.svg'"
         alt="Plus"
       />
     </div>
